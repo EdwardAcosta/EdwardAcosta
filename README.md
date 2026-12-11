@@ -1,6 +1,6 @@
-- 👋 Hi, I’m Edward Rene Acosta.
-- 👀 I’m interested in Web based database Applications.
-- 🌱 Am currently tinkering with Web Developement, Python, Django, Ruby On Rails, and Mysql2 
+- 👋 
+- 👀 
+- 🌱  
 - 💞️ 
 - 📫 
 - 
